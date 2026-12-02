@@ -1,0 +1,11 @@
+{
+  "name": "cicd-lab-demo",
+  "version": "1.0.0",
+  "description": "CI/CD practical demonstration",
+  "main": "index.js",
+  "scripts": {
+    "lint": "node --check index.js",
+    "test": "node --test",
+    "build": "node --check index.js"
+  }
+}
